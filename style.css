@@ -1,0 +1,79 @@
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin: 25px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+input,
+select,
+button {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    padding: 6px;
+}
+
+#login {
+    max-width: 300px;
+}
+
+#login input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#login button {
+    margin-top: 15px;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    border: 1px solid #999;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #eeeeee;
+}
+
+td:first-child {
+    text-align: left;
+    min-width: 180px;
+}
+
+td input {
+    width: 65px;
+    border: none;
+    text-align: center;
+    background: transparent;
+    padding: 5px;
+}
+
+td input:focus {
+    outline: 2px solid #555;
+}
+
+#mensaje,
+#mensajeLogin {
+    font-size: 13px;
+}

@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal académico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- INICIO DE SESIÓN -->
+
+    <section id="login">
+
+        <h1>Portal académico</h1>
+
+        <form id="formLogin">
+
+            <label>Correo electrónico</label>
+            <input type="email" id="correo" required>
+
+            <label>Contraseña</label>
+            <input type="password" id="password" required>
+
+            <button type="submit">Iniciar sesión</button>
+
+        </form>
+
+        <p id="mensajeLogin"></p>
+
+    </section>
+
+
+    <!-- PORTAL ACADÉMICO -->
+
+    <section id="portal" hidden>
+
+        <h1>Portal académico</h1>
+
+        <button id="btnSalir">Cerrar sesión</button>
+
+        <hr>
+
+        <label>Operación:</label>
+
+        <select id="operacion">
+            <option value="captura">Capturar calificaciones</option>
+            <option value="consulta">Consultar calificaciones</option>
+        </select>
+
+
+        <!-- SELECCIÓN DE MATERIA -->
+
+        <div id="selectorMateria">
+
+            <label>Materia:</label>
+
+            <select id="materias"></select>
+
+        </div>
+
+
+        <!-- SELECCIÓN DE ALUMNO -->
+
+        <div id="selectorAlumno" hidden>
+
+            <label>Alumno:</label>
+
+            <select id="alumnos"></select>
+
+        </div>
+
+
+        <!-- TABLA DE CALIFICACIONES -->
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th id="encabezado">Alumno</th>
+                    <th>Parcial 1</th>
+                    <th>Parcial 2</th>
+                    <th>Parcial 3</th>
+                    <th>Promedio</th>
+                    <th>Final</th>
+                    <th>Extraordinario</th>
+                </tr>
+            </thead>
+
+            <tbody id="tablaCalificaciones">
+            </tbody>
+
+        </table>
+
+        <p id="mensaje"></p>
+
+    </section>
+
+
+    <!-- BIBLIOTECA DE SUPABASE -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- NUESTRO JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
